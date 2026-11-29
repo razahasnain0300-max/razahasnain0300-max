@@ -439,12 +439,20 @@ Git · GitHub · API testing · deployment · debugging · AI-assisted developme
 <details>
 <summary><b>LOAD MORE PROJECTS — Show projects 21–24 (click to expand)</b></summary>
 
+<a id="project-ceo-amaken"></a>
+
+[![CEO Amaken Real Estate showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/main/assets/projects/ceo-amaken.svg)](#project-ceo-amaken)
+
 <details>
 <summary><b>▸ 21 / CEO Amaken Real Estate</b></summary>
 
 Private project repository. Public demo and implementation details are subject to verification.
 
 </details>
+
+<a id="project-herhaven"></a>
+
+[![HerHaven showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/main/assets/projects/herhaven.svg)](#project-herhaven)
 
 <details>
 <summary><b>▸ 22 / HerHaven</b></summary>
@@ -453,12 +461,20 @@ Private project repository. Public demo and implementation details are subject t
 
 </details>
 
+<a id="project-upstand"></a>
+
+[![Upstand Fit Out Services showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/main/assets/projects/upstand.svg)](#project-upstand)
+
 <details>
 <summary><b>▸ 23 / Upstand Fit Out Services</b></summary>
 
 Private project repository. Public demo and implementation details are subject to verification.
 
 </details>
+
+<a id="project-syeds-store"></a>
+
+[![Syeds Collection Store showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/main/assets/projects/syeds-store.svg)](#project-syeds-store)
 
 <details>
 <summary><b>▸ 24 / Syeds Collection Store</b></summary>
