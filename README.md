@@ -151,6 +151,7 @@ Git · GitHub · API testing · deployment · debugging · AI-assisted developme
 <div align="center">
 
 ![Featured Projects](https://img.shields.io/badge/FEATURED_PROJECTS-05-8EFF24?style=for-the-badge&labelColor=07120B)
+![Total Projects](https://img.shields.io/badge/TOTAL_PROJECTS-24-8EFF24?style=for-the-badge&labelColor=07120B)
 
 </div>
 
@@ -435,7 +436,40 @@ Git · GitHub · API testing · deployment · debugging · AI-assisted developme
 
 </details>
 
-<b>All 20 portfolio entries are now shown.</b>
+<details>
+<summary><b>LOAD MORE PROJECTS — Show projects 21–24 (click to expand)</b></summary>
+
+<details>
+<summary><b>▸ 21 / CEO Amaken Real Estate</b></summary>
+
+Private project repository. Public demo and implementation details are subject to verification.
+
+</details>
+
+<details>
+<summary><b>▸ 22 / HerHaven</b></summary>
+
+Private project repository. Public demo and implementation details are subject to verification.
+
+</details>
+
+<details>
+<summary><b>▸ 23 / Upstand Fit Out Services</b></summary>
+
+Private project repository. Public demo and implementation details are subject to verification.
+
+</details>
+
+<details>
+<summary><b>▸ 24 / Syeds Collection Store</b></summary>
+
+Private project repository. Public demo and implementation details are subject to verification.
+
+</details>
+
+</details>
+
+<b>All 24 portfolio entries are now shown.</b>
 
 </details>
 
