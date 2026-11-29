@@ -1,4 +1,5 @@
 import os,json,urllib.request,re,html,hashlib
+import xml.etree.ElementTree as ET
 from pathlib import Path
 token=os.environ["PORTFOLIO_TOKEN"]
 if not token: raise SystemExit("Configure PORTFOLIO_TOKEN")
@@ -27,6 +28,7 @@ for i in range(0,len(extra),5):
   title=html.escape(name.replace("-"," ").replace("_"," ").upper())
   template=Path("assets/projects/companyweb.svg").read_text()
   card=template.replace("COMPANY WEB",title).replace("Corporate Website","Software Project").replace('font-size="65"',f'font-size="{min(65, max(12, int(1200/max(len(title),1))))}"')
+  ET.fromstring(card)
   Path(f"assets/projects/{slug}.svg").write_text(card)
   lines.extend([f'<a id="{slug}"></a>',"",f'[![Project showcase](https://raw.githubusercontent.com/{owner}/{owner}/main/assets/projects/{slug}.svg)](#{slug})',"",f"<details><summary><b>{html.escape(name)}</b></summary>","","Project preview; implementation and deployment not verified.","","</details>",""])
  lines.extend(["</details>",""])
