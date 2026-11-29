@@ -463,7 +463,7 @@ Private project repository. Public demo and implementation details are subject t
 
 <a id="project-upstand"></a>
 
-[![Upstand Fit Out Services showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/main/assets/projects/upstand.svg)](#project-upstand)
+[![Upstand Fit Out Services showcase](https://raw.githubusercontent.com/razahasnain0300-max/razahasnain0300-max/8508f166d26d6c644326a768b008b644cb496a4f/assets/projects/upstand.svg)](#project-upstand)
 
 <details>
 <summary><b>▸ 23 / Upstand Fit Out Services</b></summary>
