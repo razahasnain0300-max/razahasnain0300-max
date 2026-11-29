@@ -1,4 +1,4 @@
-import os,json,urllib.request,re,html
+import os,json,urllib.request,re,html,hashlib
 from pathlib import Path
 token=os.environ["PORTFOLIO_TOKEN"]
 if not token: raise SystemExit("Configure PORTFOLIO_TOKEN")
@@ -23,7 +23,12 @@ lines=[start]
 for i in range(0,len(extra),5):
  lines.extend([f"<details><summary><b>LOAD MORE PROJECTS — {25+i}–{24+i+len(extra[i:i+5])}</b></summary>",""])
  for name in extra[i:i+5]:
-  lines.extend([f"<details><summary><b>{html.escape(name)}</b></summary>","","Project preview; implementation and deployment not verified.","","</details>",""])
+  slug="auto-"+hashlib.sha256(name.encode()).hexdigest()[:16]
+  title=html.escape(name.replace("-"," ").replace("_"," ").upper())
+  template=Path("assets/projects/companyweb.svg").read_text()
+  card=template.replace("COMPANY WEB",title).replace("Corporate Website","Software Project").replace('font-size="65"',f'font-size="{min(65, max(12, int(1200/max(len(title),1))))}"')
+  Path(f"assets/projects/{slug}.svg").write_text(card)
+  lines.extend([f'<a id="{slug}"></a>',"",f'[![Project showcase](https://raw.githubusercontent.com/{owner}/{owner}/main/assets/projects/{slug}.svg)](#{slug})',"",f"<details><summary><b>{html.escape(name)}</b></summary>","","Project preview; implementation and deployment not verified.","","</details>",""])
  lines.extend(["</details>",""])
 lines.append(end)
 block="\n".join(lines)
